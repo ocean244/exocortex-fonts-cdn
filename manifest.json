@@ -1,11 +1,11 @@
 {
-  "run_id": "unified_20261229T220707Z",
-  "generated_utc": "2026-12-29T22:07:08.488076+00:00",
+  "run_id": "unified_20261229T221220Z",
+  "generated_utc": "2026-12-29T22:12:21.555130+00:00",
   "primary_family": "Exocortex UI",
   "telemetry_family": "Exocortex UI Telemetry",
-  "dual_inline_css_bytes": 40342,
-  "telemetry_inline_css_bytes": 18777,
-  "iife_js_bytes": 30983,
+  "dual_inline_css_bytes": 40270,
+  "telemetry_inline_css_bytes": 18765,
+  "iife_js_bytes": 31459,
   "stale_removed": 2,
   "records": [
     {
@@ -115,20 +115,20 @@
       ],
       "sizes": {
         "orig_woff2": 68852,
-        "hardened_woff2": 16064,
-        "baked_woff2": 12280,
-        "reduction_pct": 76.67
+        "hardened_woff2": 16020,
+        "baked_woff2": 12272,
+        "reduction_pct": 76.73
       },
       "artifacts": {
         "native_ttf": "/storage/emulated/0/S24/Fonts/DIST_MESH/ttf_native/circular-sp-ui-v3-t-book-450-normal.ttf",
         "hardened_ttf": "/storage/emulated/0/S24/Fonts/DIST_MESH/pro/ttf_hardened/exocortex-ui-book-hardened.ttf",
         "telemetry_baked_ttf": "/storage/emulated/0/S24/Fonts/DIST_MESH/pro/ttf_telemetry_baked/exocortex-ui-book-telemetry-baked.ttf",
-        "cdn_hardened_woff2": "fonts/exocortex-ui-hardened.e20efc79c1.woff2",
-        "cdn_baked_woff2": "fonts/exocortex-ui-telemetry.7e2fb6a802.woff2"
+        "cdn_hardened_woff2": "fonts/exocortex-ui-hardened.083268584d.woff2",
+        "cdn_baked_woff2": "fonts/exocortex-ui-telemetry.44f432e9ab.woff2"
       },
       "sri": {
-        "hardened": "sha384-EXFMo4d1TNEeO7ilHT5HXWNwWnrlX7UasP1lJRg0cqaTcMpBUDxqcTyhYrtFcGpp",
-        "baked": "sha384-Zfn4mX4LfeSoe9TxM9jrLEE5VOfoKTULcUE64KlsNpEcwj87KCOEtPPrHLKwVzTc"
+        "hardened": "sha384-C1hSukTz6FqfTfOf/xuropIRVOEmebL2clY6N9actbQRqAgorhnXEtSCqtNwBPZ9",
+        "baked": "sha384-+tf1Z//VXJT9HE2ATMW9BB2xDQuJJ+Xxh1aGR/o5aWFUqj/Bz9HLhl9BiliV50cJ"
       }
     }
   ]

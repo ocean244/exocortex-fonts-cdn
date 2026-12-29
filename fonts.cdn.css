@@ -1,7 +1,7 @@
 /* EXOCORTEX UNIFIED EDGE STYLESHEET (VERIFIED WOFF2) */
 @font-face {
   font-family: 'Exocortex UI';
-  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0/fonts/exocortex-ui-hardened.e20efc79c1.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.1/fonts/exocortex-ui-hardened.083268584d.woff2') format('woff2');
   font-weight: 400 450;
   font-style: normal;
   font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: 'Exocortex UI Telemetry';
-  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0/fonts/exocortex-ui-telemetry.7e2fb6a802.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.1/fonts/exocortex-ui-telemetry.44f432e9ab.woff2') format('woff2');
   font-weight: 400 450;
   font-style: normal;
   font-display: swap;
@@ -19,7 +19,7 @@
   --font-ui-primary: 'Exocortex UI', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-ui-telemetry: 'Exocortex UI Telemetry', ui-monospace, SFMono-Regular, monospace;
   --mesh-accent: #00e5a0;
-  --mesh-config: '{"edgeOrigin":"https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0","profile":"permanent_jsdelivr_cdn","country":"GLOBAL"}';
+  --mesh-config: '{"edgeOrigin":"https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.1","profile":"permanent_jsdelivr_cdn","country":"GLOBAL"}';
 }
 #mesh-resilient-shadow-host { all: initial; position: fixed; z-index: 2147483647; pointer-events: none; inset: 0; }
 .font-ui { font-family: var(--font-ui-primary); text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
