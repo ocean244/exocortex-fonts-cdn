@@ -1,0 +1,53 @@
+/* EXOCORTEX UNIFIED EDGE STYLESHEET (VERIFIED WOFF2) */
+@font-face {
+  font-family: 'Exocortex UI';
+  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0/fonts/exocortex-ui-hardened.e20efc79c1.woff2') format('woff2');
+  font-weight: 400 450;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Exocortex UI Telemetry';
+  src: url('https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0/fonts/exocortex-ui-telemetry.7e2fb6a802.woff2') format('woff2');
+  font-weight: 400 450;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-ui-primary: 'Exocortex UI', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-ui-telemetry: 'Exocortex UI Telemetry', ui-monospace, SFMono-Regular, monospace;
+  --mesh-accent: #00e5a0;
+  --mesh-config: '{"edgeOrigin":"https://cdn.jsdelivr.net/gh/ocean244/exocortex-fonts-cdn@v1.0.0","profile":"permanent_jsdelivr_cdn","country":"GLOBAL"}';
+}
+#mesh-resilient-shadow-host { all: initial; position: fixed; z-index: 2147483647; pointer-events: none; inset: 0; }
+.font-ui { font-family: var(--font-ui-primary); text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+.telemetry-num, .tnum { font-family: var(--font-ui-telemetry); font-variant-numeric: tabular-nums lining-nums; font-feature-settings: 'tnum' 1, 'case' 1; }
+.ot-aalt { font-feature-settings: 'aalt' 1; }
+.ot-calt { font-feature-settings: 'calt' 1; }
+.ot-case { font-feature-settings: 'case' 1; }
+.ot-cpsp { font-feature-settings: 'cpsp' 1; }
+.ot-dnom { font-feature-settings: 'dnom' 1; }
+.ot-frac { font-feature-settings: 'frac' 1; }
+.ot-kern { font-feature-settings: 'kern' 1; }
+.ot-liga { font-feature-settings: 'liga' 1; }
+.ot-locl { font-feature-settings: 'locl' 1; }
+.ot-nalt { font-feature-settings: 'nalt' 1; }
+.ot-numr { font-feature-settings: 'numr' 1; }
+.ot-ordn { font-feature-settings: 'ordn' 1; }
+.ot-salt { font-feature-settings: 'salt' 1; }
+.ot-sinf { font-feature-settings: 'sinf' 1; }
+.ot-ss01 { font-feature-settings: 'ss01' 1; }
+.ot-ss02 { font-feature-settings: 'ss02' 1; }
+.ot-ss03 { font-feature-settings: 'ss03' 1; }
+.ot-ss04 { font-feature-settings: 'ss04' 1; }
+.ot-ss05 { font-feature-settings: 'ss05' 1; }
+.ot-ss06 { font-feature-settings: 'ss06' 1; }
+.ot-ss07 { font-feature-settings: 'ss07' 1; }
+.ot-subs { font-feature-settings: 'subs' 1; }
+.ot-sups { font-feature-settings: 'sups' 1; }
+.ot-tnum { font-feature-settings: 'tnum' 1; }
+.pua-circular-sp-ui-v3-t-book-ue000::before { font-family: 'Exocortex UI'; content: '\e000'; font-style: normal; display: inline-block; }
+.pua-circular-sp-ui-v3-t-book-ue002::before { font-family: 'Exocortex UI'; content: '\e002'; font-style: normal; display: inline-block; }
+.pua-circular-sp-ui-v3-t-book-uf6c3::before { font-family: 'Exocortex UI'; content: '\f6c3'; font-style: normal; display: inline-block; }

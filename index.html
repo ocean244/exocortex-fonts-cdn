@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EXOCORTEX UNIFIED FONT MESH // LIVE NODE</title>
+  <link rel="stylesheet" href="./fonts.cdn.css" crossorigin="anonymous" />
+  <script src="./mesh_resilient.iife.js" crossorigin="anonymous" defer></script>
+  <style>
+    :root { color-scheme: dark; --bg:#080c12; --panel:#111824; --bd:#223044; --fg:#eaf2ff; --ok:#00e5a0; --cy:#22d3ee; }
+    body { margin:0; padding:24px; background:var(--bg); color:var(--fg); font-family:var(--font-ui-primary); }
+    .card { background:var(--panel); border:1px solid var(--bd); border-radius:12px; padding:18px; margin-bottom:18px; }
+    .dual { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px; }
+    .box { background:#090d14; border:1px solid var(--bd); border-radius:8px; padding:14px; font-size:1.5rem; }
+    .pgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:10px; }
+    .pcard { display:flex; align-items:center; gap:10px; padding:10px; background:#090d14; border:1px solid var(--bd); border-radius:8px; }
+    .pico { width:32px; height:32px; color:var(--cy); }
+    button { background:rgba(0,229,160,0.16); color:var(--ok); border:1px solid var(--ok); padding:8px 14px; border-radius:8px; cursor:pointer; font-family:inherit; }
+  </style>
+</head>
+<body class="font-ui">
+  <div class="card">
+    <h1 style="margin:0 0 8px">EXOCORTEX UNIFIED FONT MESH</h1>
+    <p style="margin:0 0 12px;color:#8fa3bf">Standard: <strong>Exocortex UI</strong> | Telemetry-Baked: <strong>Exocortex UI Telemetry</strong> | Polskie znaki: <strong>Zażółć gęślą jaźń — ZAŻÓŁĆ GĘŚLĄ JAŹŃ</strong></p>
+    <button onclick="window.MeshResilient && window.MeshResilient.toggleHUD(true)">OTWÓRZ SHADOW DOM HUD (Alt+Shift+M)</button>
+  </div>
+  <div class="card">
+    <h2 style="margin:0 0 12px">Wypalone tnum + case (Zero-CSS vs Standard)</h2>
+    <div class="dual">
+      <div class="box"><small style="display:block;font-size:0.75rem;color:#f87171">STANDARD (bez CSS OpenType)</small><div id="c1" style="font-family:'Exocortex UI'">00:00:00.000</div></div>
+      <div class="box"><small style="display:block;font-size:0.75rem;color:#00e5a0">TELEMETRY-BAKED (wypalone w cmap)</small><div id="c2" style="font-family:'Exocortex UI Telemetry'">00:00:00.000</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2 style="margin:0 0 12px">Glify PUA (SVG Sprite)</h2>
+    <div class="pgrid"><div class="pcard"><svg class="pico"><use href="./pua_sprite.svg#circular-sp-ui-v3-t-book-ue000"/></svg><code>U+E000 (uniE000)</code></div><div class="pcard"><svg class="pico"><use href="./pua_sprite.svg#circular-sp-ui-v3-t-book-ue002"/></svg><code>U+E002 (uniE002)</code></div><div class="pcard"><svg class="pico"><use href="./pua_sprite.svg#circular-sp-ui-v3-t-book-uf6c3"/></svg><code>U+F6C3 (commaaccent)</code></div></div>
+  </div>
+  <script>
+    function tick() {
+      const s = new Date().toISOString().slice(11, 23) + ' | [' + (100000 + Math.sin(performance.now()/150)*88888.88).toFixed(2) + ']';
+      document.getElementById('c1').textContent = s;
+      document.getElementById('c2').textContent = s;
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

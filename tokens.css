@@ -1,0 +1,69 @@
+
+/* DESIGN TOKENS & OPENTYPE TELEMETRY UTILITIES */
+:root {
+  --font-ui-primary: 'Circular Sp UI v3 T', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-telemetry-features: 'tnum' 1, 'lnum' 1, 'zero' 1, 'kern' 1, 'liga' 1;
+}
+
+.font-ui {
+  font-family: var(--font-ui-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.telemetry-num, .tnum {
+  font-family: var(--font-ui-primary);
+  font-variant-numeric: tabular-nums lining-nums slashed-zero;
+  font-feature-settings: 'tnum' 1, 'lnum' 1, 'zero' 1;
+}
+.ot-aalt { font-feature-settings: 'aalt' 1; }
+.ot-calt { font-feature-settings: 'calt' 1; }
+.ot-case { font-feature-settings: 'case' 1; }
+.ot-cpsp { font-feature-settings: 'cpsp' 1; }
+.ot-dnom { font-feature-settings: 'dnom' 1; }
+.ot-frac { font-feature-settings: 'frac' 1; }
+.ot-kern { font-feature-settings: 'kern' 1; }
+.ot-liga { font-feature-settings: 'liga' 1; }
+.ot-locl { font-feature-settings: 'locl' 1; }
+.ot-nalt { font-feature-settings: 'nalt' 1; }
+.ot-numr { font-feature-settings: 'numr' 1; }
+.ot-ordn { font-feature-settings: 'ordn' 1; }
+.ot-salt { font-feature-settings: 'salt' 1; }
+.ot-sinf { font-feature-settings: 'sinf' 1; }
+.ot-ss01 { font-feature-settings: 'ss01' 1; }
+.ot-ss02 { font-feature-settings: 'ss02' 1; }
+.ot-ss03 { font-feature-settings: 'ss03' 1; }
+.ot-ss04 { font-feature-settings: 'ss04' 1; }
+.ot-ss05 { font-feature-settings: 'ss05' 1; }
+.ot-ss06 { font-feature-settings: 'ss06' 1; }
+.ot-ss07 { font-feature-settings: 'ss07' 1; }
+.ot-subs { font-feature-settings: 'subs' 1; }
+.ot-sups { font-feature-settings: 'sups' 1; }
+.ot-tnum { font-feature-settings: 'tnum' 1; }
+
+/* PUA GLYPH UTILITY CLASSES */
+.pua-circular-sp-ui-v3-t-book-450-normal-ue000::before {
+  font-family: 'Circular Sp UI v3 T';
+  font-weight: 450;
+  content: '\e000';
+  speak: never;
+  font-style: normal;
+  display: inline-block;
+}
+.pua-circular-sp-ui-v3-t-book-450-normal-ue002::before {
+  font-family: 'Circular Sp UI v3 T';
+  font-weight: 450;
+  content: '\e002';
+  speak: never;
+  font-style: normal;
+  display: inline-block;
+}
+.pua-circular-sp-ui-v3-t-book-450-normal-uf6c3::before {
+  font-family: 'Circular Sp UI v3 T';
+  font-weight: 450;
+  content: '\f6c3';
+  speak: never;
+  font-style: normal;
+  display: inline-block;
+}
